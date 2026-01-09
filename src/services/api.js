@@ -21,7 +21,7 @@ export async function analyzeBarcode(barcode) {
     return response.data;
   } catch (error) {
     throw new Error(
-      error.response?.data?.error || 
+      error.response?.data?.error ||
       'Failed to analyze barcode. Please try again.'
     );
   }
@@ -43,7 +43,7 @@ export async function analyzeImage(imageFile) {
     return response.data;
   } catch (error) {
     throw new Error(
-      error.response?.data?.error || 
+      error.response?.data?.error ||
       'Failed to analyze image. Please try again.'
     );
   }
